@@ -70,8 +70,7 @@ Fill in the URL format as follows:
 **For normal connection:**  
 jdbc:hive2://\<server\>:\<port10000\>/\<database\>  
 **For kerberos connection:**  
-jdbc:hive2://\<fqdn for server\>:\<port10000\>/\<database\>
-;principal=hive/\<fqdn for server\>@\<REALM\>;kerberosAuthType=loginUserFromSubject
+jdbc:hive2://\<fqdn for server\>:\<port10000\>/\<database\>;principal=hive/\<fqdn for server\>@\<REALM\>;kerberosAuthType=loginUserFromSubject
 
 Note that the number following port is the default hive2 port (10000).  If your system uses a different port as the default, you can put that here.
 Don’t worry about Driver Class at the moment.
