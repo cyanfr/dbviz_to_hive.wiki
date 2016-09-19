@@ -10,7 +10,9 @@ OK not ALL about the jars, but many of the problems you might encounter will be 
 
 ### Some Suggestions On Where To Get jar Files
 With the assistance of your Hadoop/HiveServer2 administrators, you should be able to obtain the necessary .jar files from locations on your hadoop servers/environment like:
+
 Hadoop: /usr/lib/hadoop/lib
+
 Hive: /usr/lib/hive/lib
 
 NOTE: For HDP 2.2 there are some simpler instructions (which call out only needing 5 jar files) at https://streever.atlassian.net/wiki/x/DABD.
