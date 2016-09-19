@@ -9,10 +9,8 @@ This is how I got DBVisualizer on Windows working with Hortonworks HiveServer2. 
 OK not ALL about the jars, but many of the problems you might encounter will be because of not having the right jar files.  **The very best place to get the proper jars for the environment you are trying to connect to is...the environment you are trying to connect to.**  The jars needed will be very particular to your environment.  So jar files obtained from standard Apache Hadoop install may not work for you.  The best place ultimately to get the jar files you need is from your actual environment.
 
 ### Some Suggestions On Where To Get jar Files
-With the assistance of your Hadoop/HiveServer2 administrators, you should be able to obtain the necessary .jar files from locations on your hadoop servers/environment like:
-
-Hadoop: /usr/lib/hadoop/lib
-
+With the assistance of your Hadoop/HiveServer2 administrators, you should be able to obtain the necessary .jar files from locations on your hadoop servers/environment like:  
+Hadoop: /usr/lib/hadoop/lib  
 Hive: /usr/lib/hive/lib
 
 NOTE: For HDP 2.2 there are some simpler instructions (which call out only needing 5 jar files) at https://streever.atlassian.net/wiki/x/DABD.
