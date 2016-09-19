@@ -67,9 +67,9 @@ In the Driver Manager pane, click the “Create a new driver” icon and an empt
 
 Give the Driver a proper name.  In this case we will use Hortonwork HiveServer2.
 Fill in the URL format as follows:  
-For normal connection:  
-jdbc:hive2://\<server\>:\<port10000\>/\<database\>
-For kerberos connection:  
+**For normal connection:**  
+jdbc:hive2://\<server\>:\<port10000\>/\<database\>  
+**For kerberos connection:**  
 jdbc:hive2://\<fqdn for server\>:\<port10000\>/\<database\>
 ;principal=hive/\<fqdn for server\>@\<REALM\>;kerberosAuthType=loginUserFromSubject
 
